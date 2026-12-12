@@ -69,7 +69,7 @@ Run this after few minutes
 kubectl describe vpa nginx-vpa
 ```
 
-### Update VPA mode to Auto
+### Update VPA mode to Recreate
 
 Terminal Tab 1
 ```sh
@@ -79,7 +79,7 @@ Terminal Tab 2
 ```sh
 kubectl edit vpa nginx-vpa
 ```
-Modify updateMode from `off` to `Auto`
+Modify updateMode from `off` to `Recreate`
 
 ### Delete the Resources Created
 ```sh
