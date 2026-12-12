@@ -31,7 +31,7 @@ helm repo add traefik https://traefik.github.io/charts
 
 helm repo update
 
-helm install traefik traefik/traefik --namespace traefik --create-namespace --set service.type=ClusterIP
+helm install traefik traefik/traefik --namespace traefik --create-namespace --set service.spec.type=LoadBalancer
 ```
 
 ### Step 5: Verify the Ingress Controller Resource
